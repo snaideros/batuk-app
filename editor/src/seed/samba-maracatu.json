@@ -1,0 +1,312 @@
+{
+  "id": "samba-maracatu",
+  "title": "Samba Maracatu",
+  "subtitle": "Fanfare Percussive",
+  "style": "Maracatu",
+  "bpm": 100,
+  "subdivision": 4,
+  "notes": "Départ au sifflet (1 coup long + 4 coups courts). Bien marquer le contretemps sur les caixas et garder le pas posé sur les temps forts.",
+  "updatedAt": "2026-12-20T08:00:00Z",
+  "sections": [
+    {
+      "id": "sec-intro",
+      "title": "Intro (x2)",
+      "kind": "intro",
+      "beats": 8,
+      "rowsPerLine": 4,
+      "showFootsteps": true,
+      "badge": "x2",
+      "notes": "Appel du repinique suivi de l'entrée progressive des surdos.",
+      "tracks": [
+        {
+          "instrument": "repinique",
+          "label": "Repinique",
+          "steps": [
+            { "index": 0, "symbol": "R", "modifiers": ["accent"], "cue": "whistle" },
+            { "index": 2, "symbol": "L", "modifiers": [] },
+            { "index": 3, "symbol": "R", "modifiers": [] },
+            { "index": 4, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 6, "symbol": "L", "modifiers": [] },
+            { "index": 8, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 9, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 10, "symbol": "Z", "modifiers": [] },
+            { "index": 12, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 14, "symbol": "R", "modifiers": [] },
+            { "index": 15, "symbol": "L", "modifiers": [] },
+            { "index": 16, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 20, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 22, "symbol": "L", "modifiers": [] },
+            { "index": 24, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 26, "symbol": "L", "modifiers": [] },
+            { "index": 28, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 30, "symbol": "L", "modifiers": [] },
+            { "index": 31, "symbol": "R", "modifiers": [] }
+          ]
+        },
+        {
+          "instrument": "caixa",
+          "label": "Caixa (Caisse claire)",
+          "steps": [
+            { "index": 0, "symbol": "R", "modifiers": ["accent"], "cue": "whistle" },
+            { "index": 1, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 2, "symbol": "Z", "modifiers": [] },
+            { "index": 4, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 6, "symbol": "L", "modifiers": [] },
+            { "index": 7, "symbol": "R", "modifiers": [] },
+            { "index": 8, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 10, "symbol": "Z", "modifiers": [] },
+            { "index": 12, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 13, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 14, "symbol": "R", "modifiers": [] },
+            { "index": 15, "symbol": "L", "modifiers": [] },
+            { "index": 16, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 17, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 18, "symbol": "R", "modifiers": [] },
+            { "index": 19, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 20, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 22, "symbol": "Z", "modifiers": [] },
+            { "index": 24, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 26, "symbol": "L", "modifiers": [] },
+            { "index": 27, "symbol": "R", "modifiers": [] },
+            { "index": 28, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 30, "symbol": "R", "modifiers": [] },
+            { "index": 31, "symbol": "L", "modifiers": [] }
+          ]
+        },
+        {
+          "instrument": "surdo1",
+          "label": "Surdo 1 (Grave)",
+          "steps": [
+            { "index": 16, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 20, "symbol": "stopped", "modifiers": [] },
+            { "index": 24, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 28, "symbol": "S1", "modifiers": ["accent"] }
+          ]
+        },
+        {
+          "instrument": "surdo2",
+          "label": "Surdo 2 (Médium)",
+          "steps": [
+            { "index": 18, "symbol": "S2", "modifiers": [] },
+            { "index": 22, "symbol": "S2", "modifiers": [] },
+            { "index": 26, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 30, "symbol": "S2", "modifiers": [] }
+          ]
+        }
+      ],
+      "blocks": [
+        { "start": 0, "end": 16, "label": "Fill", "color": "amber" }
+      ]
+    },
+    {
+      "id": "sec-tourne",
+      "title": "Tourne Maracatu",
+      "kind": "tourne",
+      "beats": 8,
+      "rowsPerLine": 4,
+      "showFootsteps": true,
+      "badge": "1",
+      "notes": "Groove lourd et chaloupé : les surdos 1/2/3 dessinent la clé du baque virado.",
+      "tracks": [
+        {
+          "instrument": "caixa",
+          "label": "Caixa (Caisse claire)",
+          "steps": [
+            { "index": 0, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 1, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 2, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 3, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 4, "symbol": "Z", "modifiers": [] },
+            { "index": 6, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 7, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 8, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 10, "symbol": "L", "modifiers": [] },
+            { "index": 11, "symbol": "R", "modifiers": [] },
+            { "index": 12, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 13, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 14, "symbol": "Z", "modifiers": [] },
+            { "index": 16, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 17, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 18, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 19, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 20, "symbol": "Z", "modifiers": [] },
+            { "index": 22, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 23, "symbol": "L", "modifiers": ["ghost"] },
+            { "index": 24, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 26, "symbol": "L", "modifiers": [] },
+            { "index": 27, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 28, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 30, "symbol": "L", "modifiers": [] },
+            { "index": 31, "symbol": "R", "modifiers": [] }
+          ]
+        },
+        {
+          "instrument": "surdo1",
+          "label": "Surdo 1 (Grave)",
+          "steps": [
+            { "index": 0, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 3, "symbol": "S1", "modifiers": [] },
+            { "index": 8, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 12, "symbol": "stopped", "modifiers": [] },
+            { "index": 16, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 19, "symbol": "S1", "modifiers": [] },
+            { "index": 24, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 28, "symbol": "S1", "modifiers": ["accent"] }
+          ]
+        },
+        {
+          "instrument": "surdo2",
+          "label": "Surdo 2 (Médium)",
+          "steps": [
+            { "index": 4, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 6, "symbol": "S2", "modifiers": [] },
+            { "index": 10, "symbol": "S2", "modifiers": [] },
+            { "index": 14, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 20, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 22, "symbol": "S2", "modifiers": [] },
+            { "index": 26, "symbol": "S2", "modifiers": [] },
+            { "index": 30, "symbol": "S2", "modifiers": ["accent"] }
+          ]
+        },
+        {
+          "instrument": "surdo3",
+          "label": "Surdo 3 (Coupe / Terceira)",
+          "steps": [
+            { "index": 2, "symbol": "S3", "modifiers": [] },
+            { "index": 5, "symbol": "S3", "modifiers": ["accent"] },
+            { "index": 9, "symbol": "S3", "modifiers": [] },
+            { "index": 11, "symbol": "S3", "modifiers": ["accent"] },
+            { "index": 13, "symbol": "S3", "modifiers": [] },
+            { "index": 15, "symbol": "S3", "modifiers": ["accent"] },
+            { "index": 18, "symbol": "S3", "modifiers": [] },
+            { "index": 21, "symbol": "S3", "modifiers": ["accent"] },
+            { "index": 25, "symbol": "S3", "modifiers": [] },
+            { "index": 27, "symbol": "S3", "modifiers": ["accent"] },
+            { "index": 31, "symbol": "S3", "modifiers": [] }
+          ]
+        },
+        {
+          "instrument": "agogo",
+          "label": "Agogô",
+          "steps": [
+            { "index": 0, "symbol": "cross", "modifiers": ["accent"] },
+            { "index": 3, "symbol": "L", "modifiers": [] },
+            { "index": 6, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 8, "symbol": "L", "modifiers": [] },
+            { "index": 11, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 14, "symbol": "L", "modifiers": [] },
+            { "index": 16, "symbol": "cross", "modifiers": ["accent"] },
+            { "index": 19, "symbol": "L", "modifiers": [] },
+            { "index": 22, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 24, "symbol": "L", "modifiers": [] },
+            { "index": 27, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 30, "symbol": "L", "modifiers": [] }
+          ]
+        }
+      ],
+      "blocks": []
+    },
+    {
+      "id": "sec-break-1",
+      "title": "Break #1 — Appel & Réponse",
+      "kind": "break",
+      "beats": 4,
+      "rowsPerLine": 4,
+      "showFootsteps": true,
+      "badge": "B1",
+      "notes": "Silence sec des graves sur les temps 2 et 3 avant reprise plein pot.",
+      "tracks": [
+        {
+          "instrument": "repinique",
+          "label": "Repinique",
+          "steps": [
+            { "index": 0, "symbol": "rimshot", "modifiers": ["accent"], "cue": "whistle" },
+            { "index": 2, "symbol": "R", "modifiers": [] },
+            { "index": 3, "symbol": "L", "modifiers": [] },
+            { "index": 4, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 6, "symbol": "cross", "modifiers": [] },
+            { "index": 8, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 9, "symbol": "L", "modifiers": [] },
+            { "index": 10, "symbol": "R", "modifiers": [] },
+            { "index": 11, "symbol": "L", "modifiers": [] },
+            { "index": 12, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 14, "symbol": "rimshot", "modifiers": ["accent"] }
+          ]
+        },
+        {
+          "instrument": "caixa",
+          "label": "Caixa (Caisse claire)",
+          "steps": [
+            { "index": 0, "symbol": "cross", "modifiers": [] },
+            { "index": 4, "symbol": "cross", "modifiers": [] },
+            { "index": 8, "symbol": "Z", "modifiers": [] },
+            { "index": 10, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 12, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 14, "symbol": "rimshot", "modifiers": ["accent"] }
+          ]
+        },
+        {
+          "instrument": "surdo1",
+          "label": "Surdo 1 (Grave)",
+          "steps": [
+            { "index": 12, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 14, "symbol": "S1", "modifiers": ["accent"] }
+          ]
+        }
+      ],
+      "blocks": [
+        { "start": 0, "end": 8, "label": "Appel", "color": "sky" },
+        { "start": 8, "end": 16, "label": "Réponse", "color": "rose" }
+      ]
+    },
+    {
+      "id": "sec-outro",
+      "title": "Outro — Finale",
+      "kind": "outro",
+      "beats": 4,
+      "rowsPerLine": 4,
+      "showFootsteps": true,
+      "badge": "F",
+      "notes": "Frappe finale unisson et étouffement net au signal du chef.",
+      "tracks": [
+        {
+          "instrument": "caixa",
+          "label": "Caixa (Caisse claire)",
+          "steps": [
+            { "index": 0, "symbol": "R", "modifiers": ["accent"], "cue": "whistle" },
+            { "index": 2, "symbol": "R", "modifiers": ["accent"] },
+            { "index": 4, "symbol": "Z", "modifiers": ["accent"] },
+            { "index": 8, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 10, "symbol": "rimshot", "modifiers": ["accent"] },
+            { "index": 12, "symbol": "R", "modifiers": ["accent", "stopped"] }
+          ]
+        },
+        {
+          "instrument": "surdo1",
+          "label": "Surdo 1 (Grave)",
+          "steps": [
+            { "index": 0, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 2, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 8, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 10, "symbol": "S1", "modifiers": ["accent"] },
+            { "index": 12, "symbol": "S1", "modifiers": ["accent", "stopped"] }
+          ]
+        },
+        {
+          "instrument": "surdo2",
+          "label": "Surdo 2 (Médium)",
+          "steps": [
+            { "index": 0, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 2, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 8, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 10, "symbol": "S2", "modifiers": ["accent"] },
+            { "index": 12, "symbol": "S2", "modifiers": ["accent", "stopped"] }
+          ]
+        }
+      ],
+      "blocks": [
+        { "start": 12, "end": 16, "label": "Stop!", "color": "rose" }
+      ]
+    }
+  ]
+}

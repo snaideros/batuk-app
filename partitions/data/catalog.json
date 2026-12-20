@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-20T08:00:00Z",
+  "songs": [
+    {
+      "id": "samba-maracatu",
+      "title": "Samba Maracatu",
+      "subtitle": "Fanfare Percussive",
+      "style": "Maracatu",
+      "bpm": 100,
+      "instruments": ["caixa", "repinique", "surdo1", "surdo2", "surdo3", "agogo"],
+      "file": "songs/samba-maracatu.json",
+      "updatedAt": "2026-12-20T08:00:00Z"
+    },
+    {
+      "id": "samba-enredo",
+      "title": "Samba Enredo",
+      "subtitle": "Batucada de Déambulation",
+      "style": "Samba Enredo",
+      "bpm": 122,
+      "instruments": ["repinique", "caixa", "surdo1", "surdo2", "surdo3", "tamborim", "agogo", "chocalho", "cuica"],
+      "file": "songs/samba-enredo.json",
+      "updatedAt": "2026-12-20T08:00:00Z"
+    }
+  ]
+}
